@@ -22,9 +22,9 @@ En _stores_ se encuentran las bases de datos utilizadas en el ejercicio.
 
 Son las predicciones de cada modelo utilizado.
 
-### document
+### report
 
-Archivo .pdf con el documento final del problem set. 
+Archivos .pdf con el documento final y el enunciado del problem set. 
 
 ### views
 
