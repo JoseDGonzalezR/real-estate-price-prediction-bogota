@@ -61,7 +61,7 @@ incluyó:
 -   Exploración inicial de modelos basados en árboles.
 
 El proyecto fue desarrollado conjuntamente con Catalina Durán, Héctor
-Segura, Santiago Herrera y José González. La posición en Kaggle y los
+Segura, y Santiago Herrera. La posición en Kaggle y los
 resultados globales corresponden al trabajo del equipo.
 
 ## Repositorio original
