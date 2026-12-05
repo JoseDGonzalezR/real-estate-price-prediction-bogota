@@ -60,8 +60,8 @@ incluyó:
     incluyendo partición de datos y validación cruzada.
 -   Exploración inicial de modelos basados en árboles.
 
-El proyecto fue desarrollado conjuntamente con Catalina Durán, Héctor
-Segura, y Santiago Herrera. La posición en Kaggle y los
+El proyecto fue desarrollado conjuntamente con Catalina Durán (@catalinad18), Héctor
+Segura (@HectorSegura), y Santiago Herrera (@s-herrerag). La posición en Kaggle y los
 resultados globales corresponden al trabajo del equipo.
 
 ## Repositorio original
